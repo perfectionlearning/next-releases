@@ -46,7 +46,20 @@ window.RELEASES = [
       { title: "What's New in Perfection Next", note: "November 29, 2026 entry - the customer-facing summary of this release", url: "https://support.perfectionlearning.com/en/articles/18247074-what-s-new-in-perfection-next" }
     ],
 
-    screenshots: [],
+    screenshots: [
+      { area: "Fluency Lab", title: "Fluency reports show comprehension and why a read has no score",
+        caption: "Class Fluency Report with the new Comprehension card and column, and Incomplete read in place of scores (demo class on prod, 11/30).",
+        articles: [{ label: "Fluency reports", url: "https://support.perfectionlearning.com/en/articles/9631290-using-reports-in-perfection-next#h_dab6638860" }],
+        shots: [
+          { file: "img/r26-5/class-fluency-report-comprehension.png", label: "Class Fluency Report" }
+        ] },
+      { area: "Fluency Lab", title: "Fluency Gradebook labels",
+        caption: "Fluency Gradebook showing Incomplete read and Needs grading in place of scores, with Show set to Best Attempt (demo class on prod, 11/30).",
+        articles: [{ label: "Fluency Gradebook", url: "https://support.perfectionlearning.com/en/articles/9631290-using-reports-in-perfection-next#h_dab6638860" }],
+        shots: [
+          { file: "img/r26-5/fluency-gradebook-labels.png", label: "Fluency Gradebook" }
+        ] }
+    ],
 
     faq: [
       { group: "Fluency Lab", items: [
