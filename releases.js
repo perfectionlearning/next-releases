@@ -6,6 +6,91 @@
 
 window.RELEASES = [
   {
+    id: "r26-5",
+    label: "R26.5",
+    status: "released",
+    dates: "Released 11/30/2026",
+    note: "Live on prod (deployed overnight 11/29-11/30, about 2 AM CT on 11/30). Support Center articles below are published. The Roster Sync Delete District Configuration option (PN-2566) went out earlier, on 11/23, and was used to purge Eastchester on 11/25. Moved to R26.6: PLC Admin Impersonate User with the DA/SA Stop impersonation fix (PN-2072), Assessment Builder Wiley answer order (PN-2429), and the Marion County license information fixes (PN-2058). Also deployed between R26.4 and R26.5 without a release label, not reviewed for this page: PN-2529, PN-2541, PN-2545, PN-2546, PN-2577, PN-2582 and several rostering support tickets.",
+    summary: "Fluency reports show comprehension and say why a read has no score, and the Class Gradebook shows Fluency Lab reads by status. Downloaded answer keys show Graph Points answers, Download to Print shows Yes/No questions with Yes and No columns, and Item Analysis numbers multi-part questions 8 instead of 8A.",
+    updated: "11/30/2026",
+    contact: "Katrina Keay",
+
+    changes: [
+      { area: "Fluency Lab", title: "Fluency reports show comprehension and why a read has no score",
+        detail: "The Class Fluency Report and Fluency Gradebook have a Comprehension column - the percent of Cold Read questions answered correctly (Warm Reads show N/A). Reads submitted as incomplete show Incomplete read, reads waiting for the teacher's review show Needs grading, and neither counts toward the WCPM, accuracy, fluency, and prosody averages. Show switches between Average, Latest Attempt, and Best Attempt. Reported for FL Connections Reading Grade 7.",
+        tickets: ["PN-2504", "PN-2506"] },
+      { area: "Fluency Lab", title: "Class Gradebook shows Fluency Lab reads by status",
+        detail: "Fluency Lab reads are scored for fluency rather than graded like other assignments, so the Class Gradebook column header says Status only and the cells show a status icon instead of a percent or points. They don't count toward the Class Average. Selecting a student's Completed icon opens the graded read. On the Class Assignment Report, the analysis options in the Actions menu show Not available for these reads.",
+        tickets: ["PN-2506"] },
+      { area: "Fluency Lab", title: "Fluency and Prosody scores show as percents",
+        detail: "Fluency and Prosody scores show as percents, and the grading view shows the prosody rubric total with its percent, for example 10/16 (63%).",
+        tickets: ["PN-2504", "PN-2506"] },
+      { area: "Assessments", title: "Downloaded answer keys show Graph Points answers",
+        detail: "Download Answer Key now shows the answer for Graph Points questions (they printed as blank space). Checked on prod by QA 11/30. The Fill-in (Equation Editor) answers in the same ticket couldn't be reproduced on QA1, QA2 or prod (Jason, 11/16), so nothing changed there. Print Answer Key picks up this fix through PN-2337, which is still on QA1 - see Known issues.",
+        tickets: ["PN-2522"] },
+      { area: "Assessments", title: "Yes/No questions print with Yes and No columns",
+        detail: "Download to Print PDFs from the Assessment Library show Yes/No questions with separate Yes and No columns instead of a broken layout.",
+        tickets: ["PN-2116"] },
+      { area: "Reports", title: "Item Analysis numbers multi-part questions 8, not 8A",
+        detail: "In the Item Analysis report, multi-part questions show the question number only, for example 8 instead of 8A. Each part still has its own column. Checked on prod by QA 11/30.",
+        tickets: ["PN-2547"] },
+      { area: "Internal - Rostering", title: "Roster Sync can delete a district's integration configuration",
+        detail: "Roster Sync > Integration Management has a Delete District Configuration option, shown only after Purging District Data is complete for that district. It removes the district's integration configuration so the district can be set up again (for example under a new partner) without a developer task. It doesn't purge roster data - Purging District Data still does that. First used 11/25 to purge Eastchester Union Free School District (PID 779976), which had no active licenses, so it can re-sync with the Infinite Campus GUID as its ClassLink identifier. Donna confirmed 11/30 that PN Admin shows the district as not integrated. Duy's instructions: Rostering Purging District Data Guide (Confluence, SD space).",
+        tickets: ["PN-2566", "PN-2420"] }
+    ],
+
+    articles: [
+      { title: "Using Reports in Perfection Next", note: "Updated 11/30 - Fluency reports (Comprehension, Incomplete read and Needs grading labels, Latest and Best Attempt), Class Gradebook Status only for Fluency Lab reads, Class Assignment Report note, and new report screenshots with demo students", url: "https://support.perfectionlearning.com/en/articles/9631290-using-reports-in-perfection-next" },
+      { title: "Using Fluency Lab", note: "Updated 11/30 - Reports Dashboard text, screenshots with clean names, and Good to Know and Tip callouts", url: "https://support.perfectionlearning.com/en/articles/16223368-using-fluency-lab" },
+      { title: "What to Include When You Contact Technical Support", note: "New 11/30 - what to send Technical Support so they can find a problem faster (Customer Service collection)", url: "https://support.perfectionlearning.com/en/articles/18594968-what-to-include-when-you-contact-technical-support" },
+      { title: "What's New in Perfection Next", note: "November 29, 2026 entry - the customer-facing summary of this release", url: "https://support.perfectionlearning.com/en/articles/18247074-what-s-new-in-perfection-next" }
+    ],
+
+    screenshots: [],
+
+    faq: [
+      { group: "Fluency Lab", items: [
+        { q: "\"Why doesn't my Fluency Lab read show a score in the Class Gradebook?\"",
+          a: "Fluency Lab reads are scored for fluency rather than graded like other assignments, so the Class Gradebook shows their status. Select the Completed icon to open the graded read, or use the Class Fluency Report and Fluency Gradebook for scores." },
+        { q: "\"A student's read says Incomplete read.\"",
+          a: "The read was submitted as incomplete, so it has no fluency scores and doesn't count toward the class averages." },
+        { q: "\"A student's read says Needs grading.\"",
+          a: "The read is waiting for your review. Once you grade it, the scores show and count toward the averages." }
+      ]},
+      { group: "Answer keys", items: [
+        { q: "\"My printed answer key is missing the Graph Points answer.\"",
+          a: "Use Download Answer Key - it shows Graph Points answers since R26.5. The Print Answer Key fix is still in testing (PN-2337)." }
+      ]}
+    ],
+
+    knownIssues: [
+      { title: "Print Answer Key: Graph Points answers may still be blank.",
+        detail: "Download Answer Key is fixed (PN-2522). Print uses the same path only after PN-2337, which is still on QA1 - inferred from the ticket comments, not checked on prod." },
+      { title: "Item Analysis: Level 1 band label.",
+        detail: "PN-2547 also reported Level 1 showing <50 instead of <65 on QA. The fix comments only cover the 8 vs 8A numbering - not confirmed whether the band label changed." },
+      { title: "View Assessment: some questions show out of order.",
+        detail: "Carried from R26.4. The fix is queued for QA2 (PN-2503)." },
+      { title: "AP English practice exams: teacher views show AP History directions above the exam's own.",
+        detail: "Carried from R26.4 - a fix is in progress (PN-2492). The essays are now numbered 1, 2, 3 on prod (PN-2493). The missing space after the number wasn't rechecked." },
+      { title: "AP Literature Practice Exam I: poem line numbers run into the text.",
+        detail: "Carried from R26.4. In question 1, lines 5 and 10 read \"5Within...\" and \"10Haunt...\"." },
+      { title: "AP English Grading Assistant: some summaries are missing a word.",
+        detail: "Carried from R26.4 - a fix is in progress (PN-2486)." },
+      { title: "Downloaded test PDFs: stacked fractions in a bulleted list can overlap.",
+        detail: "Carried from R26.4. The fix is approved for prod but not deployed yet (PN-2482)." },
+      { title: "Stop impersonation logs you out (District and School Admins).",
+        detail: "Carried from R26.2. Sign back in. The fix moved to R26.6 (PN-2072)." },
+      { title: "Assessment Builder: Wiley answer choices list the correct answer first.",
+        detail: "Carried from R26.4. The fix moved to R26.6 (PN-2429)." },
+      { title: "AP U.S. History Assessment Library: broken logo for students.",
+        detail: "Carried from R26.3. Cosmetic only - the fix is queued for QA2 (PN-2462)." },
+      { title: "Interactive Edition: Text to Speech and Immersive Reader can play at the same time.",
+        detail: "Carried from R26.4. Pause one before starting the other (PN-2534)." },
+      { title: "JAWS: opening Immersive Reader announces \"Exit button\" before \"Play button\".",
+        detail: "Carried from R26.4 (PN-2535)." }
+    ]
+  },
+  {
     id: "r26-4",
     label: "R26.4",
     status: "released",
