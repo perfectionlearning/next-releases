@@ -6,6 +6,56 @@
 
 window.RELEASES = [
   {
+    id: "r26-6",
+    label: "R26.6",
+    status: "released",
+    dates: "Released 12/13/2026",
+    note: "Deployed over the weekend of 12/13. Verified on prod by QA: PN-2327, PN-2442, PN-2495, PN-2583, PN-2593 (U1996D only), PN-1403. PN-2058 (License information screens, deployed 12/13 about 11:14 PM PT) was checked on prod 12/14 with a District Admin account. Deployed but not yet verified on prod when this was written: PN-2393 and PN-2530 (Submit on past-due Incomplete work, deployed 12/14 about 1:48 AM PT), and PN-48 (one active session per user, deployed 12/13 about 11:49 PM PT; no product review or user testing recorded). Labeled R26-6 but shipped earlier: PN-2544 (Canvas sync, verified on prod 12/3). Moved out of R26.6: Assessment Builder Wiley answer order (PN-2429) and PLC Admin Impersonate User (PN-2072) - check their status before listing them.",
+    summary: "District Admin passwords follow the same rule as other roles, the License screens have a Grade/Level column, Interactive Lesson opens in Connections Literature Course III, and Measuring Up students see their proficiency data. Submitting past-due Incomplete work and one active session per user are deployed and waiting on prod checks.",
+    updated: "12/14/2026",
+    contact: "Katrina Keay",
+    changes: [
+      { area: "Everyone", title: "One active session per user (auto-logout)",
+        detail: "UNVERIFIED on prod. Signing in on a second device or browser ends the earlier session. A first check on prod 12/14 did not see the earlier session end, so this is not confirmed either way yet.",
+        tickets: ["PN-48"] },
+      { area: "Admins", title: "School and District license information screens",
+        detail: "The Manage Licenses page has a Grade/Level column in both the District Level and School Level views, with sort and filter. Product search works, and the School Level view has a School column and no School dropdown. Checked on prod 12/14 as a District Admin.",
+        tickets: ["PN-2058"] },
+      { area: "Assignments", title: "Submit on past-due Incomplete Interactive Edition and Fluency Lab work",
+        detail: "UNVERIFIED on prod. Students can submit Incomplete work after the due date for Interactive Edition and Fluency Lab assignments.",
+        tickets: ["PN-2393", "PN-2530"] },
+      { area: "eBooks", title: "HTML eBook reader",
+        detail: "The HTML eBook reader is deployed. Wiley eText U1996D opens in it for teachers and students (checked on prod by QA 12/14). U1997D and U1998D were not shown in the QA check, and it has not been checked in other accounts.",
+        tickets: ["PN-2593"] },
+      { area: "Interactive Edition", title: "Interactive Lesson highlights and opens",
+        detail: "The Interactive Lesson (T5325D) is highlighted when selected and opens instead of hanging. Checked on prod by QA.",
+        tickets: ["PN-2583"] },
+      { area: "Reports", title: "Proficiency data shows for students in a Measuring Up class",
+        detail: "Students in a Measuring Up class who were missing proficiency data now see it. Checked on prod by QA.",
+        tickets: ["PN-2495"] },
+      { area: "Sign-in", title: "District Admin passwords follow the same rule as other roles",
+        detail: "The District Admin password rule now matches School Admin, Teacher, and Student. Checked on prod by QA.",
+        tickets: ["PN-2442"] },
+      { area: "Text", title: "Grammar sweep round 2 copy fixes",
+        detail: "Spelling and grammar fixes on teacher and student screens. Checked on prod by QA.",
+        tickets: ["PN-2327"] },
+      { area: "Internal", title: "PLC Admin user level",
+        detail: "Internal user level for PLC Admin. Checked on prod by QA.",
+        tickets: ["PN-1403"] }
+    ],
+    articles: [
+      { title: "What's New in Perfection Next", note: "December 13, 2026 entry covers this release.", url: "https://support.perfectionlearning.com/en/articles/18247074-what-s-new-in-perfection-next" },
+      { title: "Options When a Student Needs to Redo or Fix Work", note: "New help article, listed in the December 13 What's New entry.", url: "https://support.perfectionlearning.com/en/articles/18786441-options-when-a-student-needs-to-redo-or-fix-work" }
+    ],
+    screenshots: [],
+    faq: [],
+    knownIssues: [
+      { title: "eBooks on the Samples site.",
+        detail: "Jesse reported 12/13 that eBooks stopped working on the Samples site after the ebook server switchover on 12/11 (PN-446). Reassigned to Eugene; still open." }
+    ]
+  },
+
+  {
     id: "r26-5",
     label: "R26.5",
     status: "released",
