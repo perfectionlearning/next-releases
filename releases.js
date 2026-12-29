@@ -6,11 +6,118 @@
 
 window.RELEASES = [
   {
+    id: "r26-7",
+    label: "R26.7",
+    status: "released",
+    dates: "Released 12/27/2026",
+    note: "Live on production since the evening of 12/27 and checked on production 12/27-12/28. The Support Center articles below are published.",
+    summary: "An updated Assessment Builder, reopening submitted work, a cleaner student To Do list, and fixes for test submission, grading, and Connections Reading status.",
+    updated: "12/29/2026",
+    contact: "Katrina Keay",
+    changes: [
+      { area: "Assignments", title: "Reopen submitted work",
+        detail: "While students can still work on an assignment, teachers can reopen submitted work for one student or several. Answers and feedback stay, and all scores are cleared. Teacher-scored questions need grading again after the student resubmits.",
+        tickets: ["PN-2256"] },
+      { area: "Assignments", title: "Overdue work moves to My Progress",
+        detail: "After the due date (or the end date with a Grace Period), unfinished Interactive Edition and Fluency Lab work leaves To Do and shows in My Progress as Incomplete. Students can still submit it.",
+        tickets: ["PN-2162"] },
+      { area: "Reports", title: "Averages count finished, graded work",
+        detail: "The Class Average includes only students whose work is submitted and fully graded.",
+        tickets: ["PN-2256"] },
+      { area: "Assessment Builder", title: "Choose question types",
+        detail: "Question types are listed with counts, grouped as Auto-scored and Teacher-scored. Multi-part questions count once, and True/False questions are labeled correctly.",
+        tickets: ["PN-2444", "PN-2599", "PN-2600"] },
+      { area: "Assessment Builder", title: "Better automatic selection",
+        detail: "Multi-part questions stay together, and questions are spread more evenly across standards or topics and difficulty. Generate Replacement Question offers new questions.",
+        tickets: ["PN-2586", "PN-2509"] },
+      { area: "Assessment Builder", title: "Longer assessments and complete passage lists",
+        detail: "Adding 30 or more questions no longer shows an error, the passage list shows every passage, and each passage keeps its questions together.",
+        tickets: ["PN-2210", "PN-2642", "PN-2645", "PN-2725"] },
+      { area: "Assessment Builder", title: "Fewer lost or broken steps",
+        detail: "You're asked before leaving unsaved work on most screens (see Known issues), switching products opens the right one, and adding questions to an ELA assessment no longer crashes.",
+        tickets: ["PN-2392", "PN-2664", "PN-2727"] },
+      { area: "Assessment Builder", title: "Answer keys, print, and reports",
+        detail: "Answer keys, printed copies, and reports match the new question types, and Drag and Drop answers are easier to see.",
+        tickets: ["PN-2644", "PN-2523"] },
+      { area: "Wiley", title: "Answer order and randomized values",
+        detail: "Randomize question values per student is now a setting on Assessment Details. The correct answer is no longer always listed as A.",
+        tickets: ["PN-2590", "PN-2429"] },
+      { area: "Assessments", title: "Fewer accidental submissions",
+        detail: "On tests with a Check Your Work page, students confirm before submitting or moving on, and see which questions are unanswered. The final Submit button is now centered, away from Next.",
+        tickets: ["PN-2656", "PN-2269"] },
+      { area: "Connections Reading", title: "Finished assignments show Completed",
+        detail: "An assignment no longer stays In Progress after everything is submitted and graded.",
+        tickets: ["PN-2632"] },
+      { area: "Grading", title: "Grading view fits narrower windows",
+        detail: "Question text is no longer cut off in narrower windows.",
+        tickets: ["PN-2571"] }
+    ],
+    articles: [
+      { title: "What's New in Perfection Next", note: "The December 27, 2026 entry covers this release.",
+        url: "https://support.perfectionlearning.com/en/articles/18247074-what-s-new-in-perfection-next" },
+      { title: "Build Your Own Assessment with the Assessment Builder", note: "New 12/28: Automatic and Manual, question types, Add Items, and printing.",
+        url: "https://support.perfectionlearning.com/en/articles/16775375-build-your-own-assessment-with-the-assessment-builder" },
+      { title: "Options When a Student Needs to Redo or Fix Work", note: "Updated 12/28: how to use Reopen for Students.",
+        url: "https://support.perfectionlearning.com/en/articles/18786441-options-when-a-student-needs-to-redo-or-fix-work" },
+      { title: "Using the Interactive Edition", note: "Updated 12/28: the Submit This Page? message, reopened work, and past-due work in My Progress.",
+        url: "https://support.perfectionlearning.com/en/articles/9921749-using-the-interactive-edition" },
+      { title: "Creating an Assignment in Perfection Next", note: "Updated 12/28: past-due work moves from To Do to My Progress.",
+        url: "https://support.perfectionlearning.com/en/articles/16978816-creating-an-assignment-in-perfection-next" },
+      { title: "Using Reports in Perfection Next", note: "Updated 12/28: who counts in the Class Average and Group Average.",
+        url: "https://support.perfectionlearning.com/en/articles/9631290-using-reports-in-perfection-next" },
+      { title: "Wiley Assessment Builder: Frequently Asked Questions", note: "Updated 12/28: the randomize setting, answer order, and reopening work.",
+        url: "https://support.perfectionlearning.com/en/articles/17720695-wiley-assessment-builder-frequently-asked-questions" },
+      { title: "The Authentic AP Testing Experience", note: "Updated 12/28: the confirmation before submitting or leaving a section.",
+        url: "https://support.perfectionlearning.com/en/articles/17253005-the-authentic-ap-testing-experience" },
+      { title: "Signing in with Google (Google Classroom)", note: "Updated 12/28: what students see on To Do and in My Progress.",
+        url: "https://support.perfectionlearning.com/en/articles/17666490-signing-in-with-google-google-classroom" }
+    ],
+    screenshots: [],
+    faq: [
+      { group: "Reopening work", items: [
+        { q: "\"Can I reopen a student's work?\"",
+          a: "Yes, if the student has submitted and the due date (or the end date with a Grace Period) hasn't passed. On the Dashboard, open the assignment's Actions menu and select Reopen for Students." },
+        { q: "\"What happens to the student's score when I reopen?\"",
+          a: "Answers and feedback stay, but all scores clear, including scores the teacher entered, and this can't be undone. After the student resubmits, grade any teacher-scored questions again." },
+        { q: "\"The date has passed. What can I do?\"",
+          a: "Create a new assignment for the students who need to redo the work." }
+      ]},
+      { group: "To Do and My Progress", items: [
+        { q: "\"Where did the overdue assignments go?\"",
+          a: "Past-due Interactive Edition and Fluency Lab work moved to My Progress, marked Incomplete. Students can't change their answers, but they can still submit what they have." }
+      ]},
+      { group: "Averages", items: [
+        { q: "\"Why did my class average change?\"",
+          a: "It now includes only work that is submitted and fully graded. Students who haven't submitted no longer count as 0." }
+      ]},
+      { group: "Assessment Builder", items: [
+        { q: "\"I built an assessment and it's gone.\"",
+          a: "If the teacher left Add Items from the Home link before saving, a new assessment is lost without a warning. Select Done, then Save, before leaving. A fix is in testing (PN-2392)." },
+        { q: "\"Why does my AP question say Standard: N/A?\"",
+          a: "This is a display problem while choosing questions. The question is fine, and the code shows after the assessment is saved. A fix is in testing (PN-2444)." },
+        { q: "\"The answer key shows a different DOK level than the question.\"",
+          a: "Go by the level on the question. The answer key can show the wrong level or N/A. A fix is in testing (PN-2750)." }
+      ]},
+      { group: "Wiley", items: [
+        { q: "\"How do I give each student different numbers?\"",
+          a: "Check Randomize question values per student on Assessment Details. It works on questions that use randomized values, and it can't be changed once the assessment is assigned." }
+      ]}
+    ],
+    knownIssues: [
+      { title: "Answer keys can show the wrong DOK level or N/A.", detail: "The question itself shows the right level. PN-2750." },
+      { title: "AP question cards can show \"Standard: N/A\" while you choose questions.", detail: "The code shows after you save. PN-2444." },
+      { title: "Measuring Up Insight: the message about standards with no questions can be wrong.", detail: "ELA can list a group heading that is covered, and Math shows no message. Check the standards on the Preview before you save. PN-2586." },
+      { title: "Leaving Add Items from the Home link loses a new, unsaved assessment.", detail: "Select Done, then Save, before you leave. PN-2392." },
+      { title: "Edit criteria doesn't keep your topics on a saved AP or Wiley assessment.", detail: "AP shows no topics, and Wiley shows none checked. Change your topics before you save. PN-2760." }
+    ]
+  },
+
+  {
     id: "r26-6",
     label: "R26.6",
     status: "released",
     dates: "Released 12/13/2026",
-    note: "Deployed over the weekend of 12/13. Verified on prod by QA: PN-48 (12/14), PN-2393 and PN-2530 (12/15), PN-2327, PN-2442, PN-2495, PN-2583, PN-2593 (U1996D only), PN-1403. PN-2058 (License information screens, deployed 12/13 about 11:14 PM PT) was checked on prod 12/14 with a District Admin account. PN-48 (one active session per user) was deployed 12/13 about 11:49 PM PT. A Development account such as bts_26_da is allowed concurrent sessions by design, so the first check with it did not see the earlier session end; QA confirmed it on prod with a customer-type teacher. PN-2393 and PN-2530 (Submit on past-due Incomplete work) were deployed 12/14 about 1:48 AM PT and confirmed on prod by QA in Interactive Edition, Fluency Lab, and Bluebook, then re-checked on the student and teacher sides in Interactive Edition. Not checked on prod: the Fluency Lab and practice exam teacher views. No product review or user testing is recorded for PN-48. Labeled R26-6 but shipped earlier: PN-2544 (Canvas sync, verified on prod 12/3). Moved out of R26.6: Assessment Builder Wiley answer order (PN-2429) and PLC Admin Impersonate User (PN-2072) - check their status before listing them.",
+    note: "Deployed over the weekend of 12/13. Verified on prod by QA: PN-48 (12/14), PN-2393 and PN-2530 (12/15), PN-2327, PN-2442, PN-2495, PN-2583, PN-2593 (U1996D only), PN-1403. PN-2058 (License information screens, deployed 12/13 about 11:14 PM PT) was checked on prod 12/14 with a District Admin account. PN-48 (one active session per user) was deployed 12/13 about 11:49 PM PT. A Development account is allowed concurrent sessions by design, so the first check with it did not see the earlier session end; QA confirmed it on prod with a customer-type teacher. PN-2393 and PN-2530 (Submit on past-due Incomplete work) were deployed 12/14 about 1:48 AM PT and confirmed on prod by QA in Interactive Edition, Fluency Lab, and Bluebook, then re-checked on the student and teacher sides in Interactive Edition. Not checked on prod: the Fluency Lab and practice exam teacher views. No product review or user testing is recorded for PN-48. Labeled R26-6 but shipped earlier: PN-2544 (Canvas sync, verified on prod 12/3). Moved out of R26.6: Assessment Builder Wiley answer order (PN-2429) and PLC Admin Impersonate User (PN-2072) - check their status before listing them.",
     summary: "District Admin passwords follow the same rule as other roles, the License screens have a Grade/Level column, Interactive Lesson opens in Connections Literature Course III, and Measuring Up students see their proficiency data. Students can now submit past-due Incomplete work, and each user has one active session at a time.",
     updated: "12/15/2026",
     contact: "Katrina Keay",
@@ -63,7 +170,7 @@ window.RELEASES = [
     label: "R26.5",
     status: "released",
     dates: "Released 11/30/2026",
-    note: "Live on prod (deployed overnight 11/29-11/30, about 2 AM CT on 11/30). Support Center articles below are published. The Roster Sync Delete District Configuration option (PN-2566) went out earlier, on 11/23, and was used to purge Eastchester on 11/25. Moved to R26.6: PLC Admin Impersonate User with the DA/SA Stop impersonation fix (PN-2072), Assessment Builder Wiley answer order (PN-2429), and the Marion County license information fixes (PN-2058). Also deployed between R26.4 and R26.5 without a release label, not reviewed for this page: PN-2529, PN-2541, PN-2545, PN-2546, PN-2577, PN-2582 and several rostering support tickets.",
+    note: "Live on prod (deployed overnight 11/29-11/30, about 2 AM CT on 11/30). Support Center articles below are published. The Roster Sync Delete District Configuration option (PN-2566) went out earlier, on 11/23, and was first used on 11/25. Moved to R26.6: PLC Admin Impersonate User with the DA/SA Stop impersonation fix (PN-2072), Assessment Builder Wiley answer order (PN-2429), and the license information fixes (PN-2058). Also deployed between R26.4 and R26.5 without a release label, not reviewed for this page: PN-2529, PN-2541, PN-2545, PN-2546, PN-2577, PN-2582 and several rostering support tickets.",
     summary: "Fluency reports show comprehension and say why a read has no score, and the Class Gradebook shows Fluency Lab reads by status. Downloaded answer keys show Graph Points answers, Download to Print shows Yes/No questions with Yes and No columns, and Item Analysis numbers multi-part questions 8 instead of 8A.",
     updated: "11/30/2026",
     contact: "Katrina Keay",
@@ -88,7 +195,7 @@ window.RELEASES = [
         detail: "In the Item Analysis report, multi-part questions show the question number only, for example 8 instead of 8A. Each part still has its own column. Checked on prod by QA 11/30.",
         tickets: ["PN-2547"] },
       { area: "Internal - Rostering", title: "Roster Sync can delete a district's integration configuration",
-        detail: "Roster Sync > Integration Management has a Delete District Configuration option, shown only after Purging District Data is complete for that district. It removes the district's integration configuration so the district can be set up again (for example under a new partner) without a developer task. It doesn't purge roster data - Purging District Data still does that. First used 11/25 to purge Eastchester Union Free School District (PID 779976), which had no active licenses, so it can re-sync with the Infinite Campus GUID as its ClassLink identifier. Donna confirmed 11/30 that PN Admin shows the district as not integrated. Duy's instructions: Rostering Purging District Data Guide (Confluence, SD space).",
+        detail: "Roster Sync > Integration Management has a Delete District Configuration option, shown only after Purging District Data is complete for that district. It removes the district's integration configuration so the district can be set up again (for example under a new partner) without a developer task. It doesn't purge roster data - Purging District Data still does that. First used 11/25 for a district with no active licenses, so it can re-sync with the Infinite Campus GUID as its ClassLink identifier. Donna confirmed 11/30 that PN Admin shows the district as not integrated. Duy's instructions: Rostering Purging District Data Guide (Confluence, SD space).",
         tickets: ["PN-2566", "PN-2420"] }
     ],
 
@@ -171,13 +278,13 @@ window.RELEASES = [
         detail: "AP Lang Practice Exams I, II and III question 1 (synthesis) now get Grading Assistant feedback like questions 2 and 3 (Practice Exam I on 11/10, II and III on 11/11). Checked on prod 11/11: new essays got feedback within 10 minutes. Tiger Rock re-ran essays that were stuck Pending.",
         tickets: ["PN-2267"] },
       { area: "Post-release fix - 11/10", title: "Checkbox questions - students can check every choice",
-        detail: "Students can now check as many choices as they want on checkbox questions such as \"Select all that apply\" and \"Select TWO.\" Before, they could only check as many choices as the question had correct answers, so on \"Select all\" questions it looked like the question wasn't working (reported by Soaring Heights Charter School). Scoring is unchanged - checking more choices than the question asks for scores 0.",
+        detail: "Students can now check as many choices as they want on checkbox questions such as \"Select all that apply\" and \"Select TWO.\" Before, they could only check as many choices as the question had correct answers, so on \"Select all\" questions it looked like the question wasn't working. Scoring is unchanged - checking more choices than the question asks for scores 0.",
         tickets: ["PN-2474"] },
       { area: "Post-release fix - 11/9", title: "eBook - Immersive Reader and Text to Speech in the toolbar",
-        detail: "The Immersive Reader and Text to Speech buttons are now also in the eBook toolbar, so keyboard and screen reader (JAWS) users can Tab to them. The Immersive Reader icon on the page and the Text to Speech play button at the bottom are still there. After picking a section in Contents, focus moves to the Immersive Reader icon on that page, and the cover page has a screen reader label. Reported by Florida School for the Deaf and Blind. Went out 11/9 after the release; checked on prod 11/10.",
+        detail: "The Immersive Reader and Text to Speech buttons are now also in the eBook toolbar, so keyboard and screen reader (JAWS) users can Tab to them. The Immersive Reader icon on the page and the Text to Speech play button at the bottom are still there. After picking a section in Contents, focus moves to the Immersive Reader icon on that page, and the cover page has a screen reader label. Went out 11/9 after the release; checked on prod 11/10.",
         tickets: ["PN-2396"] },
       { area: "Students", title: "Constructed responses save after paste",
-        detail: "Pasting an answer, deleting it and pasting again now saves (reported by Coppell ISD). There's no paste lock and no teacher setting.",
+        detail: "Pasting an answer, deleting it and pasting again now saves. There's no paste lock and no teacher setting.",
         tickets: ["PN-2434", "PN-2363"] },
       { area: "Assessments", title: "Downloaded test PDFs",
         detail: "Download to Print keeps tests in portrait. Tables, dropdown options, fractions, answer boxes and multiple-choice checkboxes print cleanly.",
@@ -192,7 +299,7 @@ window.RELEASES = [
         detail: "New and changed passwords need at least 6 characters with an uppercase letter, a lowercase letter and a number. Special characters are allowed, not required. Existing passwords keep working - nobody has to change theirs.",
         tickets: ["PN-2191"] },
       { area: "Fixes", title: "Fixes",
-        detail: "Part questions are numbered correctly in Display Answers, Grade Assignment, View Assignment, View Student Work and Print Assessment (they repeated the previous question's number). A School Admin signing in through Clever no longer gets stuck on a loading spinner when switching teachers or classes (reported by IDEA Public Schools). Student Answers shows Time Spent again. Passage line numbers indent correctly in the Insight ELA passage that was reported, answer key passages have a space after the paragraph number, and the Gray Owl passage font is normal size. A content fix for item 1022856.",
+        detail: "Part questions are numbered correctly in Display Answers, Grade Assignment, View Assignment, View Student Work and Print Assessment (they repeated the previous question's number). A School Admin signing in through Clever no longer gets stuck on a loading spinner when switching teachers or classes. Student Answers shows Time Spent again. Passage line numbers indent correctly in the Insight ELA passage that was reported, answer key passages have a space after the paragraph number, and the Gray Owl passage font is normal size. A content fix for item 1022856.",
         tickets: ["PN-2470", "PN-2483", "PN-2408", "PN-2378", "PN-2377", "PN-2375", "PN-1450"] }
     ],
 
@@ -288,7 +395,7 @@ window.RELEASES = [
     status: "released",
     dates: "Released 11/1/2026",
     note: "Live on prod. Support Center articles below are published. Didn't make this release (still in testing, release not set): AP U.S. History single-prompt LEQ fix, downloaded test PDF fix, constructed-response paste fix, Manage Licenses cleanup and Impersonate User. Screen reader (JAWS) fixes and the updated Assessment Builder are planned for R26.4.",
-    summary: "Create Assignment shows the same options from any resource, with tooltips and a Learn more link. The login page says who Sign in with Google is for, and Forgot Password moved under the Password field. Also: Select Text shading on the Cambium-style test player and a Notebook fix. The CyFair sign-in code is out, but the switch hasn't happened yet.",
+    summary: "Create Assignment shows the same options from any resource, with tooltips and a Learn more link. The login page says who Sign in with Google is for, and Forgot Password moved under the Password field. Also: Select Text shading on the Cambium-style test player and a Notebook fix. The RapidIdentity sign-in code for one district is out, but the switch hasn't happened yet.",
     updated: "11/2/2026",
     contact: "Katrina Keay",
 
@@ -302,8 +409,8 @@ window.RELEASES = [
       { area: "Students", title: "Cambium-style test player - Select Text",
         detail: "Select Text choices in a passage have no gray shading until a student hovers over or selects them, like the real test.",
         tickets: ["PN-2334"] },
-      { area: "Sign-in", title: "RapidIdentity sign-in for Cypress-Fairbanks ISD",
-        detail: "Code out, switch pending - nothing changes for CyFair users yet. Once the switch is scheduled with the district, users will sign in through RapidIdentity or Schoology, with classes, rosters and grades from Schoology.",
+      { area: "Sign-in", title: "RapidIdentity sign-in for one district",
+        detail: "Code out, switch pending - nothing changes for that district's users yet. Once the switch is scheduled with the district, they will sign in through RapidIdentity or Schoology, with classes, rosters and grades from Schoology.",
         tickets: ["PN-2380"] },
       { area: "Fixes", title: "Fixes",
         detail: "Notebook entries stay put when a teacher switches Reading Selection tabs in Grade Assignment. Admin Add Students, Add Teachers and Add School Administrators forms no longer suggest saved usernames.",
@@ -355,9 +462,9 @@ window.RELEASES = [
         { q: "\"I can't tell which text I can select.\"",
           a: "Select Text choices aren't shaded until the student hovers over them or selects one, like the real test. Have them hover over the text." }
       ]},
-      { group: "Cypress-Fairbanks ISD sign-in", items: [
-        { q: "\"Did CyFair's sign-in change?\"",
-          a: "Not yet. The code is out, but the switch from ClassLink hasn't been made - CyFair users sign in the same way as before until it's scheduled with the district." }
+      { group: "RapidIdentity sign-in", items: [
+        { q: "\"Did our sign-in change to RapidIdentity?\"",
+          a: "Not yet. The code is out, but the switch from ClassLink hasn't been made - the district's users sign in the same way as before until it's scheduled with the district." }
       ]}
     ],
 
