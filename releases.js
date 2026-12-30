@@ -10,9 +10,9 @@ window.RELEASES = [
     label: "R26.7",
     status: "released",
     dates: "Released 12/27/2026",
-    note: "Live on production since the evening of 12/27 and checked on production 12/27-12/28. The Support Center articles below are published.",
+    note: "Live on production since the evening of 12/27 and checked on production 12/27-12/28. Added since then: Wiley categories (PN-2601, checked 12/29) and the prompt when leaving Add Items (PN-2392, checked 12/30). The Support Center articles below are published.",
     summary: "An updated Assessment Builder, reopening submitted work, a cleaner student To Do list, and fixes for test submission, grading, and Connections Reading status.",
-    updated: "12/29/2026",
+    updated: "12/30/2026",
     contact: "Katrina Keay",
     changes: [
       { area: "Assignments", title: "Reopen submitted work",
@@ -34,7 +34,7 @@ window.RELEASES = [
         detail: "Adding 30 or more questions no longer shows an error, the passage list shows every passage, and each passage keeps its questions together.",
         tickets: ["PN-2210", "PN-2642", "PN-2645", "PN-2725"] },
       { area: "Assessment Builder", title: "Fewer lost or broken steps",
-        detail: "You're asked before leaving unsaved work on most screens (see Known issues), switching products opens the right one, and adding questions to an ELA assessment no longer crashes.",
+        detail: "You're asked before leaving unsaved work on most screens, including Add Items. Switching products opens the right one, and adding questions to an ELA assessment no longer crashes.",
         tickets: ["PN-2392", "PN-2664", "PN-2727"] },
       { area: "Assessment Builder", title: "Answer keys, print, and reports",
         detail: "Answer keys, printed copies, and reports match the new question types, and Drag and Drop answers are easier to see.",
@@ -42,6 +42,9 @@ window.RELEASES = [
       { area: "Wiley", title: "Answer order and randomized values",
         detail: "Randomize question values per student is now a setting on Assessment Details. The correct answer is no longer always listed as A.",
         tickets: ["PN-2590", "PN-2429"] },
+      { area: "Wiley", title: "Filter by category and see textbook numbers",
+        detail: "On some Wiley titles, teachers can filter questions by category, such as End-of-chapter Problem, and some questions show their textbook number. The filter was checked on Fundamentals of Physics and Cutnell, and textbook numbers on Fundamentals of Physics.",
+        tickets: ["PN-2601"] },
       { area: "Assessments", title: "Fewer accidental submissions",
         detail: "On tests with a Check Your Work page, students confirm before submitting or moving on, and see which questions are unanswered. The final Submit button is now centered, away from Next.",
         tickets: ["PN-2656", "PN-2269"] },
@@ -55,7 +58,7 @@ window.RELEASES = [
     articles: [
       { title: "What's New in Perfection Next", note: "The December 27, 2026 entry covers this release.",
         url: "https://support.perfectionlearning.com/en/articles/18247074-what-s-new-in-perfection-next" },
-      { title: "Build Your Own Assessment with the Assessment Builder", note: "New 12/28: Automatic and Manual, question types, Add Items, and printing.",
+      { title: "Build Your Own Assessment with the Assessment Builder", note: "New 12/28: Automatic and Manual, question types, Add Items, and printing. Updated 12/30: leaving before you save, and Wiley categories.",
         url: "https://support.perfectionlearning.com/en/articles/16775375-build-your-own-assessment-with-the-assessment-builder" },
       { title: "Options When a Student Needs to Redo or Fix Work", note: "Updated 12/28: how to use Reopen for Students.",
         url: "https://support.perfectionlearning.com/en/articles/18786441-options-when-a-student-needs-to-redo-or-fix-work" },
@@ -92,7 +95,7 @@ window.RELEASES = [
       ]},
       { group: "Assessment Builder", items: [
         { q: "\"I built an assessment and it's gone.\"",
-          a: "If the teacher left Add Items from the Home link before saving, a new assessment is lost without a warning. Select Done, then Save, before leaving. A fix is in testing (PN-2392)." },
+          a: "Check whether they left before saving. Most screens, including Add Items, now ask \"Leave without saving?\" and Discard drops the assessment. Until the evening of 12/29, leaving Add Items from the Home link lost a new assessment without a warning (PN-2392)." },
         { q: "\"Why does my AP question say Standard: N/A?\"",
           a: "This is a display problem while choosing questions. The question is fine, and the code shows after the assessment is saved. A fix is in testing (PN-2444)." },
         { q: "\"The answer key shows a different DOK level than the question.\"",
@@ -100,14 +103,16 @@ window.RELEASES = [
       ]},
       { group: "Wiley", items: [
         { q: "\"How do I give each student different numbers?\"",
-          a: "Check Randomize question values per student on Assessment Details. It works on questions that use randomized values, and it can't be changed once the assessment is assigned." }
+          a: "Check Randomize question values per student on Assessment Details. It works on questions that use randomized values, and it can't be changed once the assessment is assigned." },
+        { q: "\"How do I find the end-of-chapter problems?\"",
+          a: "On titles that have the Category filter, such as Fundamentals of Physics and Cutnell, check only End-of-chapter Problem under Category on Assessment Details. It's also under Edit criteria in Add Items, but use it there before saving (see Known issues, PN-2760). Not every Wiley title has categories." }
       ]}
     ],
     knownIssues: [
       { title: "Answer keys can show the wrong DOK level or N/A.", detail: "The question itself shows the right level. PN-2750." },
       { title: "AP question cards can show \"Standard: N/A\" while you choose questions.", detail: "The code shows after you save. PN-2444." },
       { title: "Measuring Up Insight: the message about standards with no questions can be wrong.", detail: "ELA can list a group heading that is covered, and Math shows no message. Check the standards on the Preview before you save. PN-2586." },
-      { title: "Leaving Add Items from the Home link loses a new, unsaved assessment.", detail: "Select Done, then Save, before you leave. PN-2392." },
+      { title: "Cutnell: some question cards don't show their category.", detail: "This affects questions that have a category but no textbook number. The Category filter still finds them. PN-2601." },
       { title: "Edit criteria doesn't keep your topics on a saved AP or Wiley assessment.", detail: "AP shows no topics, and Wiley shows none checked. Change your topics before you save. PN-2760." }
     ]
   },
